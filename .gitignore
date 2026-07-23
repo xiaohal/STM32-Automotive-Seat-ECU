@@ -1,0 +1,31 @@
+# Keil MDK generated files
+Objects/
+Listings/
+DebugConfig/
+
+*.uvgui.*
+*.uvguix.*
+*.uvoptx
+*.scvd
+
+# Build files
+*.axf
+*.bak
+*.dep
+*.iex
+*.htm
+*.d
+*.lnp
+*.map
+*.tra
+*.o
+*.obj
+*.crf
+*.lst
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
